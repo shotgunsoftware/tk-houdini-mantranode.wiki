@@ -2,7 +2,7 @@ The Houdini Alembic Node App provides a custom Shotgun Alembic Output node which
 
 # General Use
 
-In order to use the Shotgun Mantra Node, save your script as a Toolkit work file first and then create a new node via the node menu in Houdini. This will create a node which looks similar to a normal Mantra output node:
+In order to use the Shotgun Mantra Node, save your script as a Toolkit work file first and then create a new node via the TAB menu in Houdini. This will create a node which looks similar to a normal Mantra output node:
 
 <center>
 ![Mantra Node](images/screenshot_a.png) 
