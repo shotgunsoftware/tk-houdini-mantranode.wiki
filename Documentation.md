@@ -14,4 +14,4 @@ The rendered files will be versioned and the version number will always follow t
 
 ## Errors
 
-The Mantra node's Output Picture is a pulldown menu which shows several options including the output path computed by Toolkit. Should there be an error in computing the path, the error will be displayed in the pulldown menu instead of the path as well as the console.
+The Mantra node's Output Picture parameter is a pulldown menu which shows several options including the output path computed by Toolkit. Should there be an error in computing the path, the error will be displayed in the pulldown menu instead of the path as well as the console.
