@@ -1,4 +1,4 @@
-Welcome to the tk-houdini-alembicnode wiki!
+Welcome to the tk-houdini-mantranode wiki!
 
 # Documentation
 For general Documentation, see the following page: [[Documentation]]
