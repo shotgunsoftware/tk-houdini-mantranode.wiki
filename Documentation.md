@@ -22,3 +22,35 @@ Rather than entering a path by hand, you just specify which configuration to use
 
 The rendered files will be versioned and the version number will always follow the current Houdini scene file version which will be incremented automatically when you publish using Multi Publish.
 
+# Configuration
+
+The Toolkit mantra node provide the ability to specify multiple output profiles for an environment configuration. Here's an example of configuring the node with multiple profiles:
+
+<pre>
+  tk-houdini:
+    apps:
+      tk-houdini-mantranode:
+        location: 
+          name: tk-houdini-mantranode
+          type: dev
+          version: v0.2.2
+        default_node_name: tk_mantra_out
+        work_file_template: houdini_shot_work
+        output_profiles:
+          - name: Primary Render
+            settings: {}
+            color: [255, 127, 0]
+            output_render_template: houdini_shot_render
+            output_ifd_template: houdini_shot_ifd
+            output_dcm_template: houdini_shot_dcm
+            output_extra_plane_template: houdini_shot_extra_plane
+          - name: Local Render
+            settings: {}
+            color: [0, 127, 255]
+            output_render_template: houdini_shot_local_render
+            output_ifd_template: houdini_shot_local_ifd
+            output_dcm_template: houdini_shot_local_dcm
+            output_extra_plane_template: houdini_shot_local_extra_plane
+</pre>
+
+You can use the output profiles to alter the look of the node via the `color` field, and you can adjust individual parms on the underlying Alembic node by supplying key/value pairs matching those parms in the `settings` field. Finally, the `output_cache_template` field drives the output path for the alembic cache written to disk. 
