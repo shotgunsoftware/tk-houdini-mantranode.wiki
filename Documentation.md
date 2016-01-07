@@ -53,4 +53,4 @@ The Toolkit mantra node provide the ability to specify multiple output profiles 
             output_extra_plane_template: houdini_shot_local_extra_plane
 </pre>
 
-You can use the output profiles to alter the look of the node via the `color` field, and you can adjust individual parms on the underlying Alembic node by supplying key/value pairs matching those parms in the `settings` field. Finally, the `output_cache_template` field drives the output path for the alembic cache written to disk. 
+You can use the output profiles to alter the look of the node via the `color` field, and you can adjust individual parms on the underlying Alembic node by supplying key/value pairs matching those parms in the `settings` field. Finally, the `output_*_template` fields drives the output paths for the files written to disk by the mantra renderer.
