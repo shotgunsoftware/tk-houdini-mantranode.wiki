@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.5
+**2016-Jan-19**
+
+Changed node label from SGTK Mantra to Shotgun Mantra
+
 # v0.2.4
 **2016-Jan-19**
 
@@ -34,6 +39,8 @@ Fixed app so that it will install with the current engine version.
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
