@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.3.1
 **2018-July-25**
 
-Fixes a bug with setting color values on node profiles. Color values now must be a list of rgb colors with values between 0.0 - 1.0.
+- Fixes a bug with converting to a standard Houdini alembic node.
+- Fixes a bug with setting color values on node profiles. Color values now must be a list of rgb colors with values between 0.0 - 1.0.
 
 # v0.3.0
 **2017-Nov-08**
