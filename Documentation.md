@@ -39,14 +39,14 @@ The Toolkit mantra node provides the ability to specify multiple output profiles
         output_profiles:
           - name: Primary Render
             settings: {}
-            color: [255, 127, 0]
+            color: [1.0, 0.5, 0.0]
             output_render_template: houdini_shot_render
             output_ifd_template: houdini_shot_ifd
             output_dcm_template: houdini_shot_dcm
             output_extra_plane_template: houdini_shot_extra_plane
           - name: Local Render
             settings: {}
-            color: [0, 127, 255]
+            color: [0.0, 0.5, 1.0]
             output_render_template: houdini_shot_local_render
             output_ifd_template: houdini_shot_local_ifd
             output_dcm_template: houdini_shot_local_dcm
