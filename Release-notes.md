@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.1
+**2018-July-25**
+
+Fixes a bug with setting color values on node profiles. Color values now must be a list of rgb colors with values between 0.0 - 1.0.
+
 # v0.3.0
 **2017-Nov-08**
 
