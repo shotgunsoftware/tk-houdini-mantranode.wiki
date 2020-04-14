@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.1
+**2020-Apr-14**
+
+Updates the otl files for Houdini 18 so the node better matches the native Mantra node.
+
+*Details:*
+
+In Houdini 18 the sgtk Mantra node now more closely matches the native Mantra node. Node properties have been added or removed, and the layout of the node has been updated. When using the sgtk Mantra node in Houdini versions prior to 18, it will use the original otls that don't contain parameter updates.
+
+
 # v0.4.0
 **2020-Mar-24**
 
